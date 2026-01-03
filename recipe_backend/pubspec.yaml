@@ -1,0 +1,11 @@
+name: recipe_backend
+version: 1.0.0
+description: Simple Dart backend for recipes with MongoDB
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  shelf: ^1.4.0
+  shelf_router: ^1.1.4
+  mongo_dart: ^0.10.0
